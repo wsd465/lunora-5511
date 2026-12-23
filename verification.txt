@@ -1,0 +1,30 @@
+LUNORA BB-0357 | Windows 10 x64 | local recovery from 657 parts, separate drive on the same computer
+$ python -I -u restore.py . --parts-dir ../parts_v2
+ZIP SHA256 OK Lunora_Main.zip 89
+ZIP SHA256 OK Lunora_SH010.zip 240
+ZIP SHA256 OK Lunora_SH020.zip 240
+ZIP SHA256 OK Lunora_SH030.zip 240
+ZIP SHA256 OK Lunora_SH040.zip 240
+ZIP SHA256 OK Lunora_SH050.zip 240
+ZIP SHA256 OK Lunora_SH060.zip 240
+PASS SHA256 | 1529 files | 6 shots | 1440 PNG | 8 Blender projects
+
+Working directory: recovered project parent with audit.py, check_media.py and restore.py
+Blender output excerpt omits compiler flags, local paths and per-shot JSON lines. See BB-0357/08_preview/Checks/projects.json for shot data.
+$ python --version
+Python 3.12.16
+$ blender --version
+Blender 4.5.3 LTS
+$ python -I restore.py --check ./BB-0357
+PASS SHA256 | 1529 files | 6 shots | 1440 PNG | 8 Blender projects
+$ blender -b --factory-startup --python-exit-code 1 -P audit.py -- ./BB-0357 checks complete
+PASS 6 scenes, 2 timelines, 1440 images, 0 missing
+Blender 4.5.3 LTS (hash 67807e1800cc built 2025-09-09 01:33:33)
+
+Blender quit
+$ python -I check_media.py ./BB-0357
+ffmpeg version 9.0.2-essentials_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers
+PASS 6 x 240 RGB16 PNG | 1920x1080 | 18 reference pairs
+PASS 3 WAV | 48000 Hz | stereo | 16-bit | 60 s
+PASS decoded master | H.264/AAC | 1920x1080 | 24 fps | 1440 frames | 60 s
+SHA256 b33ef1cf6e71f02addbc5fb1435f59536c82520b310e212e7c915466dd2fb26e
