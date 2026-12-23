@@ -2,7 +2,7 @@
 
 **BB-0357/2730 · #5511**　60 秒 · 1920 × 1080 · 24 fps · Blender 4.5.3 LTS
 
-[10 秒高清试片](Trial/Lunora_SH010_10s.mp4) · [60 秒审看版](BB-0357/08_preview/Lunora_60s_review.mp4) · [分镜表](BB-0357/shotlist.csv) · [复验索引](BB-0357/08_preview/delivery_checklist.md)
+[1080p 正片](BB-0357/07_output/Lunora_60s_1080p24.mp4) · [10 秒高清试片](Trial/Lunora_SH010_10s.mp4) · [60 秒审看版](BB-0357/08_preview/Lunora_60s_review.mp4) · [分镜表](BB-0357/shotlist.csv) · [复验索引](BB-0357/08_preview/delivery_checklist.md)
 
 ![六镜首、中、尾画面](BB-0357/08_preview/Lunora_Contact.jpg)
 
@@ -14,4 +14,8 @@
 
 [交付说明](BB-0357/交付说明.md) · [工程清单](BB-0357/manifest.json) · [素材及许可](BB-0357/02_assets/素材及许可.csv) · [创作与权属](BB-0357/rights_and_licenses.md)
 
-完整图序及音视频分卷上传中。完整剪辑请在分卷发布并还原后打开。
+## 工程与图序
+
+仓库直接提供正式成片、试片、可编辑场景、剪辑、分镜小样和清单。图序、原始音轨和核对图正在分卷上传，待 v2.0 发布后再恢复完整工程。单镜编辑和成片审看不依赖分卷。
+
+[图序及音频清单](parts.json) · [分卷校验值](Volumes.sha256) · [复验脚本](audit.py) · [素材与成片校验](check_media.py)
