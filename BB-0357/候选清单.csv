@@ -1,0 +1,2 @@
+﻿系列,名称,软件,渲染,尺寸,帧率,时长（秒）,镜头数,剪辑,外部后期,后期依赖,审看状态
+BB-0357/2730,LUNORA 面霜,Blender 4.5.3 LTS,Cycles 10 / AgX Medium High Contrast,1920×1080,24,60,6,Blender VSE,无外部合成，FFmpeg 编码 MP4,图序及两轨 WAV 均在项目内,待客户确认

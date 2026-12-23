@@ -1,0 +1,7 @@
+﻿shot,frames,unique_RGB24_decodes,motion_frames,max_clip_fraction,max_repeated_run,hold_start
+SH010,240,240,240,0.002189,1,
+SH020,240,240,240,0.005763,1,
+SH030,240,240,240,0.006862,1,
+SH040,240,240,240,0.000557,1,
+SH050,240,240,240,0.000721,1,
+SH060,240,240,193,0.000713,1,193

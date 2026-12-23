@@ -1,0 +1,86 @@
+[
+  {
+    "project": "01_project/SH010.blend",
+    "type": "Rigid Body World",
+    "embedded": true,
+    "range": [
+      -35,
+      240
+    ],
+    "baked": true,
+    "plinth_z": [
+      -0.14999999105930328,
+      -0.14964863657951355
+    ]
+  },
+  {
+    "project": "01_project/SH020.blend",
+    "type": "Rigid Body World",
+    "embedded": true,
+    "range": [
+      -35,
+      240
+    ],
+    "baked": true,
+    "plinth_z": [
+      -0.14999999105930328,
+      -0.14964863657951355
+    ]
+  },
+  {
+    "project": "01_project/SH030.blend",
+    "type": "Rigid Body World",
+    "embedded": true,
+    "range": [
+      -35,
+      240
+    ],
+    "baked": true,
+    "plinth_z": [
+      -0.14999999105930328,
+      -0.14964863657951355
+    ]
+  },
+  {
+    "project": "01_project/SH040.blend",
+    "type": "Rigid Body World",
+    "embedded": true,
+    "range": [
+      -35,
+      240
+    ],
+    "baked": true,
+    "plinth_z": [
+      -0.14999999105930328,
+      -0.14964863657951355
+    ]
+  },
+  {
+    "project": "01_project/SH050.blend",
+    "type": "Rigid Body World",
+    "embedded": true,
+    "range": [
+      -35,
+      240
+    ],
+    "baked": true,
+    "plinth_z": [
+      -0.14999999105930328,
+      -0.14964863657951355
+    ]
+  },
+  {
+    "project": "01_project/SH060.blend",
+    "type": "Rigid Body World",
+    "embedded": true,
+    "range": [
+      -35,
+      240
+    ],
+    "baked": true,
+    "plinth_z": [
+      -0.14999999105930328,
+      -0.14964863657951355
+    ]
+  }
+]

@@ -1,0 +1,224 @@
+[
+  {
+    "shot": "SH010",
+    "objects": 43,
+    "bones": [
+      "Root",
+      "Lid"
+    ],
+    "camera": "Camera | SH010",
+    "unique_camera_matrices": 239,
+    "cache": [
+      -35,
+      240
+    ],
+    "baked": true,
+    "stage_z": [
+      -0.14999999105930328,
+      -0.14964863657951355
+    ],
+    "lid_peak_offset": 0.0,
+    "lid_return": 0.0,
+    "min_axial_gap": 0.014,
+    "radial_gap": 0.031,
+    "cream_to_ceiling": 0.084,
+    "orbit_degrees": 360.00001,
+    "strip_x_1_60_120_180_240": [
+      -5.1,
+      -2.582,
+      -0.0213,
+      2.5393,
+      5.1
+    ],
+    "edge_margin": 0.06132,
+    "dependencies": [],
+    "output": "//../04_render/SH010/"
+  },
+  {
+    "shot": "SH020",
+    "objects": 43,
+    "bones": [
+      "Root",
+      "Lid"
+    ],
+    "camera": "Camera | SH020",
+    "unique_camera_matrices": 240,
+    "cache": [
+      -35,
+      240
+    ],
+    "baked": true,
+    "stage_z": [
+      -0.14999999105930328,
+      -0.14964863657951355
+    ],
+    "lid_peak_offset": 0.0,
+    "lid_return": 0.0,
+    "min_axial_gap": 0.014,
+    "radial_gap": 0.031,
+    "cream_to_ceiling": 0.084,
+    "orbit_degrees": 67.0,
+    "strip_x_1_60_120_180_240": [
+      -5.1,
+      -2.582,
+      -0.0213,
+      2.5393,
+      5.1
+    ],
+    "edge_margin": null,
+    "dependencies": [],
+    "output": "//../04_render/SH020/"
+  },
+  {
+    "shot": "SH030",
+    "objects": 43,
+    "bones": [
+      "Root",
+      "Lid"
+    ],
+    "camera": "Camera | SH030",
+    "unique_camera_matrices": 240,
+    "cache": [
+      -35,
+      240
+    ],
+    "baked": true,
+    "stage_z": [
+      -0.14999999105930328,
+      -0.14964863657951355
+    ],
+    "lid_peak_offset": 0.0,
+    "lid_return": 0.0,
+    "min_axial_gap": 0.014,
+    "radial_gap": 0.031,
+    "cream_to_ceiling": 0.084,
+    "orbit_degrees": -69.0,
+    "strip_x_1_60_120_180_240": [
+      -5.1,
+      -2.582,
+      -0.0213,
+      2.5393,
+      5.1
+    ],
+    "edge_margin": null,
+    "dependencies": [],
+    "output": "//../04_render/SH030/"
+  },
+  {
+    "shot": "SH040",
+    "objects": 43,
+    "bones": [
+      "Root",
+      "Lid"
+    ],
+    "camera": "Camera | SH040",
+    "unique_camera_matrices": 240,
+    "cache": [
+      -35,
+      240
+    ],
+    "baked": true,
+    "stage_z": [
+      -0.14999999105930328,
+      -0.14964863657951355
+    ],
+    "lid_peak_offset": 2.36,
+    "lid_return": 2.36,
+    "min_axial_gap": 0.014,
+    "radial_gap": 0.031,
+    "cream_to_ceiling": 0.084,
+    "orbit_degrees": 52.0,
+    "strip_x_1_60_120_180_240": [
+      -5.1,
+      -2.582,
+      -0.0213,
+      2.5393,
+      5.1
+    ],
+    "edge_margin": null,
+    "dependencies": [],
+    "output": "//../04_render/SH040/"
+  },
+  {
+    "shot": "SH050",
+    "objects": 43,
+    "bones": [
+      "Root",
+      "Lid"
+    ],
+    "camera": "Camera | SH050",
+    "unique_camera_matrices": 240,
+    "cache": [
+      -35,
+      240
+    ],
+    "baked": true,
+    "stage_z": [
+      -0.14999999105930328,
+      -0.14964863657951355
+    ],
+    "lid_peak_offset": 2.36,
+    "lid_return": 0.0,
+    "min_axial_gap": 0.014,
+    "radial_gap": 0.031,
+    "cream_to_ceiling": 0.084,
+    "orbit_degrees": 30.0,
+    "strip_x_1_60_120_180_240": [
+      -5.1,
+      -2.582,
+      -0.0213,
+      2.5393,
+      5.1
+    ],
+    "edge_margin": null,
+    "dependencies": [],
+    "output": "//../04_render/SH050/"
+  },
+  {
+    "shot": "SH060",
+    "objects": 43,
+    "bones": [
+      "Root",
+      "Lid"
+    ],
+    "camera": "Camera | SH060",
+    "unique_camera_matrices": 193,
+    "cache": [
+      -35,
+      240
+    ],
+    "baked": true,
+    "stage_z": [
+      -0.14999999105930328,
+      -0.14964863657951355
+    ],
+    "lid_peak_offset": 0.0,
+    "lid_return": 0.0,
+    "min_axial_gap": 0.014,
+    "radial_gap": 0.031,
+    "cream_to_ceiling": 0.084,
+    "orbit_degrees": 28.0,
+    "strip_x_1_60_120_180_240": [
+      -5.1,
+      -1.9656,
+      1.2219,
+      4.4094,
+      5.1
+    ],
+    "edge_margin": 0.09041,
+    "dependencies": [],
+    "output": "//../04_render/SH060/"
+  },
+  {
+    "timeline": "Lunora_60s",
+    "strips": 8,
+    "frames": 1440,
+    "missing_files": 0
+  },
+  {
+    "timeline": "Lunora_PNG_Master",
+    "strips": 8,
+    "frames": 1440,
+    "missing_files": 0
+  }
+]

@@ -1,0 +1,17 @@
+# LUNORA · 面霜广告
+
+**BB-0357/2730 · #5511**　60 秒 · 1920 × 1080 · 24 fps · Blender 4.5.3 LTS
+
+[10 秒高清试片](Trial/Lunora_SH010_10s.mp4) · [60 秒审看版](BB-0357/08_preview/Lunora_60s_review.mp4) · [分镜表](BB-0357/shotlist.csv) · [复验索引](BB-0357/08_preview/delivery_checklist.md)
+
+![六镜首、中、尾画面](BB-0357/08_preview/Lunora_Contact.jpg)
+
+相机绕罐一周，窄条高光扫过青釉、金圈和白瓷。镜头沿罐身字标移向盖顶花瓣，旋盖升起后贴近膏体纹理，最后回到正面。
+
+## 单镜编辑
+
+可直接用 Blender 4.5.3 LTS 打开 [SH010](BB-0357/01_project/SH010.blend) 至 [SH060](BB-0357/01_project/SH060.blend)。每个场景的模型、程序材质、灯光、相机、产品骨骼和台座刚体缓存均在工程内。选择 Orbit 调整环绕角度，移动 Sweep | strip 改变高光位置。第四、五镜的 Lid 骨骼控制旋盖。
+
+[交付说明](BB-0357/交付说明.md) · [工程清单](BB-0357/manifest.json) · [素材及许可](BB-0357/02_assets/素材及许可.csv) · [创作与权属](BB-0357/rights_and_licenses.md)
+
+完整图序及音视频分卷上传中。完整剪辑请在分卷发布并还原后打开。

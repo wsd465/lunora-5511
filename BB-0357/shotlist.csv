@@ -1,0 +1,7 @@
+﻿镜号,画面,起始帧,结束帧,起始秒,截止秒（不含）,镜内帧段,工程,图序,缓存位置,混音,小样,联系表
+SH010,低机位环绕一周，窄光掠过罐肩与正面字标,1,240,0,10,0001–0240,01_project/SH010.blend,04_render/SH010/,工程内 Rigid Body World,06_audio/Lunora_mix.wav,08_preview/SH010_review.mp4,08_preview/SH010_contact.jpg
+SH020,沿暖白瓷身推向细金圈，突出釉面与金属的反光差异,241,480,10,20,0001–0240,01_project/SH020.blend,04_render/SH020/,工程内 Rigid Body World,06_audio/Lunora_mix.wav,08_preview/SH020_review.mp4,08_preview/SH020_contact.jpg
+SH030,从罐标抬升至盖顶，沿花瓣浮雕弧移,481,720,20,30,0001–0240,01_project/SH030.blend,04_render/SH030/,工程内 Rigid Body World,06_audio/Lunora_mix.wav,08_preview/SH030_review.mp4,08_preview/SH030_contact.jpg
+SH040,侧拍旋盖沿轴抬升，移焦至罐口与膏体,721,960,30,40,0001–0240,01_project/SH040.blend,04_render/SH040/,工程内 Rigid Body World,06_audio/Lunora_mix.wav,08_preview/SH040_review.mp4,08_preview/SH040_contact.jpg
+SH050,微距掠过膏体旋纹，拉开观察旋盖归位,961,1200,40,50,0001–0240,01_project/SH050.blend,04_render/SH050/,工程内 Rigid Body World,06_audio/Lunora_mix.wav,08_preview/SH050_review.mp4,08_preview/SH050_contact.jpg
+SH060,退至正面，光带离开金圈，最后两秒定格,1201,1440,50,60,0001–0240,01_project/SH060.blend,04_render/SH060/,工程内 Rigid Body World,06_audio/Lunora_mix.wav,08_preview/SH060_review.mp4,08_preview/SH060_contact.jpg

@@ -1,0 +1,10 @@
+﻿检查项,核对位置,操作,预期,本地结果,证据
+题材与环绕,01_project/SH010.blend,逐帧检查取景、Orbit 和 Sweep,一周且主体不出画,环绕 360.00°，最小保守余量 6.13%,08_preview/Checks/scenes.json
+反光与开合,01_project/SH020.blend、SH040.blend,副本改变粗糙度与盖骨,反光和盖高可独立修改,已重渲并比较,08_preview/Checks/Controls.jpg
+缓存,03_cache/cache.json,重开六镜，重烘 SH040 副本,六镜已烘焙,六镜内嵌，重烘差值小于 0.001,08_preview/Checks/controls.json
+迁移,01_project、05_edit,在另一磁盘还原并按相对路径重开,无缺失,同机跨盘六镜及两个剪辑工程检查通过，未测第二台实体机,08_preview/Checks/projects.json
+逐帧及预览,04_render、08_preview,检查序号、图像头和同帧重渲,六组各 240 帧，18 个核对点,RGB 16 位，重渲最大平均绝对误差 0.0134（480 像素宽、8 位）,08_preview/Checks/reproduction.csv
+音视频,07_output/Lunora_60s_1080p24.mp4,完整解码并比对混音,1080p、24 fps、60 秒、双声道,1440 帧，混音相关系数 1.00000,08_preview/Checks/media.json
+权属及目录,rights_and_licenses.md,查素材记录与合同附件,素材来源及文件可追溯,已列清单，签署以双方实际文件为准,02_assets/合同附件_文件对应表.csv
+计价,时长及结算.csv,按验收时长乘单价,25 元/秒,60 秒对应 1500 元,shotlist.csv
+客户审看,08_preview/Lunora_60s_review.mp4,按镜号和时间点反馈,客户明确答复,本地待审，未记为通过,以订单回复为准
